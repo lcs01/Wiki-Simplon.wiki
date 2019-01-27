@@ -20,7 +20,7 @@ Semaine 3 :
 
 - Java : série d'exercices
 
--Découverte des méthodes agiles
+- Découverte des méthodes agiles
 
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 4 : 
