@@ -33,6 +33,8 @@ Semaine 4 :
 
 Semaine 5 : 
 
+- Ma présentation sur la POO (programmation orientée objet)
+
 - Java : série d'exercice 
 
 - Git 
@@ -75,3 +77,11 @@ Semaine 8 :
 - Installation de visual studio code pour comparer a Brackets 
 
 - Premiers pas avec php
+
+----------------------------------------------------------------------------------------------------------------------
+
+Semaine 9 : 
+
+ - Exercices html/css
+
+ - POO
