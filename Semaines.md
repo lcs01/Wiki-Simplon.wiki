@@ -10,6 +10,9 @@ Semaine 1 et 2 "La prairie" : https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON
 
 -Installation de Brackets et premiers pas avec le Html CSS ,découverte de Bootstrap 
 
+-Premiers pas avec git 
+
+-Création d'un wiki
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 3 : 
 
@@ -22,14 +25,15 @@ Semaine 4 :
 
 -Java : série d'exercices
 
- 
 -Installation d'Eclipse J2EE pour changer de Eclipse 
 
 ----------------------------------------------------------------------------------------------------------------------
 
 Semaine 5 : 
 
-Java : série d'exercice 
+-Java : série d'exercice 
+
+-Git 
 
 ----------------------------------------------------------------------------------------------------------------------
 
