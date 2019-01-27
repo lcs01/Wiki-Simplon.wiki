@@ -54,7 +54,11 @@ Semaine 7 : https://github.com/lcs01/Semaine-7-
 Semaine 8 :
 
 -Travail sur html css SASS , projet couture. 
+
 -en JS : 
+
 -Initialisation de vuejs 
+
 -Installation de nodeJS
+
 -Installation de visual studio code pour comparer a Brackets 
