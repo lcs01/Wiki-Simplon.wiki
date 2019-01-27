@@ -56,7 +56,9 @@ Semaine 7 : https://github.com/lcs01/Semaine-7-
 
 - Java : série d'exercice 
 
+- Installation de visual studio code
 
+- Installation de Netbeans
 
 ----------------------------------------------------------------------------------------------------------------------
 
@@ -74,8 +76,6 @@ Semaine 8 :
 
 - Installation de nodeJS
 
-- Installation de visual studio code pour comparer a Brackets 
-
 - Premiers pas avec php
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -85,3 +85,5 @@ Semaine 9 :
  - Exercices html/css
 
  - POO
+
+ - Installation de SublimeText 
