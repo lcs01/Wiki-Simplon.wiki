@@ -1,18 +1,18 @@
 Semaine 1 et 2 "La prairie" https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON  :
 
--Installation d'Ubuntu 
+- Installation d'Ubuntu 
 
--S'adapter à l'environnement Ubuntu, découvrir le terminal. 
+- S'adapter à l'environnement Ubuntu, découvrir le terminal. 
 
--Installation d'Eclipse 
+- Installation d'Eclipse 
 
--Premiers pas dans JAVA avec une série d'exercices 
+- Premiers pas dans JAVA avec une série d'exercices 
 
--Installation de Brackets et premiers pas avec le Html CSS ,découverte de Bootstrap 
+- Installation de Brackets et premiers pas avec le Html CSS ,découverte de Bootstrap 
 
--Premiers pas avec git 
+- Premiers pas avec git 
 
--Création d'un wiki
+- Création d'un wiki
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 3 : 
 
@@ -23,34 +23,34 @@ Semaine 3 :
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 4 : 
 
--Java : série d'exercices
+- Java : série d'exercices
 
--Installation d'Eclipse J2EE pour changer de Eclipse 
+- Installation d'Eclipse J2EE pour changer de Eclipse 
 
 ----------------------------------------------------------------------------------------------------------------------
 
 Semaine 5 : 
 
--Java : série d'exercice 
+- Java : série d'exercice 
 
--Git 
+- Git 
 
 ----------------------------------------------------------------------------------------------------------------------
 
 
 Semaine 6 : 
 
--Début du projet couture : apprendre à lire et faire une maquette de sites webs
+- Début du projet couture : apprendre à lire et faire une maquette de sites webs
 
 
--Découverte du Grid et de flexbox avec CSS 
+- Découverte du Grid et de flexbox avec CSS 
 
 
 ----------------------------------------------------------------------------------------------------------------------
 
 Semaine 7 : https://github.com/lcs01/Semaine-7-
 
--Java : série d'exercice 
+- Java : série d'exercice 
 
 
 
@@ -58,17 +58,18 @@ Semaine 7 : https://github.com/lcs01/Semaine-7-
 
 Semaine 8 :
 
--Revision des bases html css
+- Revision des bases html css
 
--CSS : découverte de SASS 
+- CSS : découverte de SASS 
 
--Travail sur le projet couture
--en JS : 
+- Travail sur le projet couture
 
--Initialisation de vuejs 
+- en JS : 
 
--Installation de nodeJS
+- Initialisation de vuejs 
 
--Installation de visual studio code pour comparer a Brackets 
+- Installation de nodeJS
 
--Premiers pas avec php
+- Installation de visual studio code pour comparer a Brackets 
+
+- Premiers pas avec php
