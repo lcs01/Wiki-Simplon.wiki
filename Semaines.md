@@ -18,7 +18,7 @@ Semaine 3 :
 
 - Premiers pas avec JavaScript 
 
--Java : série d'exercices
+- Java : série d'exercices
 
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 4 : 
