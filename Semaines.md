@@ -13,7 +13,7 @@ Semaine 1 et 2 "La prairie" : https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 3 : 
 
--Découverte de JS 
+- Premiers pas avec JavaScript 
 
 -Java : série d'exercices
 
@@ -66,3 +66,5 @@ Semaine 8 :
 -Installation de nodeJS
 
 -Installation de visual studio code pour comparer a Brackets 
+
+-Premiers pas avec php
