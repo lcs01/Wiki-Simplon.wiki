@@ -12,6 +12,7 @@ Semaine 1 et 2 "La prairie" : https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON
 
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 3 : 
+
 -Découverte de JS 
 
 -Java : série d'exercices
