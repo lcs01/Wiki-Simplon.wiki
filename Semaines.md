@@ -9,12 +9,13 @@ Semaine 1 et 2 "La prairie" : https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON
 -Premiers pas dans JAVA avec une série d'exercices 
 
 -Installation de Brackets et premiers pas avec le Html CSS ,découverte de Bootstrap 
-
+----------------------------------------------------------------------------------------------------------------------
 Semaine 3 : 
 -Découverte de JS 
 
 -Java : série d'exercices
 
+----------------------------------------------------------------------------------------------------------------------
 Semaine 4 : 
 
 -Java : série d'exercices
@@ -22,12 +23,13 @@ Semaine 4 :
  
 -Installation d'Eclipse J2EE pour changer de Eclipse 
 
-
+----------------------------------------------------------------------------------------------------------------------
 
 Semaine 5 : 
 
 Java : série d'exercice 
 
+----------------------------------------------------------------------------------------------------------------------
 
 
 Semaine 6 : 
@@ -36,12 +38,20 @@ Semaine 6 :
 -Découverte du Grid et de flexbox avec CSS 
 
 
+----------------------------------------------------------------------------------------------------------------------
+
 Semaine 7 : https://github.com/lcs01/Semaine-7-
-Java : série d'exercice 
+
+-Java : série d'exercice 
+
+
+
+----------------------------------------------------------------------------------------------------------------------
 
 Semaine 8 :
-Travail sur html css SASS , projet couture. 
-en JS : 
-Initialisation de vuejs 
-Installation de nodeJS
-Installation de visual studio code pour comparer a Brackets 
+
+-Travail sur html css SASS , projet couture. 
+-en JS : 
+-Initialisation de vuejs 
+-Installation de nodeJS
+-Installation de visual studio code pour comparer a Brackets 
