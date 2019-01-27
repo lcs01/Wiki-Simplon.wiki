@@ -1,12 +1,12 @@
 Semaine 1 et 2 "La prairie" : https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON 
 
-Installation d'Ubuntu 
+-Installation d'Ubuntu 
 
-S'adapter à l'environnement Ubuntu, découvrir le terminal. 
+-S'adapter à l'environnement Ubuntu, découvrir le terminal. 
 
-Installation d'Eclipse 
+-Installation d'Eclipse 
 
-Premiers pas dans JAVA avec une série d'exercices 
+-Premiers pas dans JAVA avec une série d'exercices 
 
 Semaine 3 : 
 
