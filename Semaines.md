@@ -53,8 +53,11 @@ Semaine 7 : https://github.com/lcs01/Semaine-7-
 
 Semaine 8 :
 
--Travail sur html css SASS , projet couture. 
+-Revision des bases html css
 
+-CSS : découverte de SASS 
+
+-Travail sur le projet couture
 -en JS : 
 
 -Initialisation de vuejs 
