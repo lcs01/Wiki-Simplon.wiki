@@ -36,6 +36,8 @@ Java : série d'exercice
 Semaine 6 : 
 
 -Début du projet couture : apprendre à lire et faire une maquette de sites webs
+
+
 -Découverte du Grid et de flexbox avec CSS 
 
 
