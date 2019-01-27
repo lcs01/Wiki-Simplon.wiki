@@ -17,14 +17,24 @@ Semaine 3 :
 
 Semaine 4 : 
 
-Java : série d'exercices 
-Installation d'Eclipse J2EE pour changer de Eclipse 
+-Java : série d'exercices
+
+ 
+-Installation d'Eclipse J2EE pour changer de Eclipse 
+
+
 
 Semaine 5 : 
 
 Java : série d'exercice 
 
+
+
 Semaine 6 : 
+
+-Début du projet couture : apprendre à lire et faire une maquette de sites webs
+-Découverte du Grid et de flexbox avec CSS 
+
 
 Semaine 7 : https://github.com/lcs01/Semaine-7-
 Java : série d'exercice 
