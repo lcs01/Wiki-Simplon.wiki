@@ -1,4 +1,4 @@
-Semaine 1 et 2 "La prairie" https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON  :
+Semaine 1 et 2 "La prairie" https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON  :+1: 
 
 - Installation d'Ubuntu 
 
@@ -87,3 +87,5 @@ Semaine 9 :
  - POO
 
  - Installation de SublimeText 
+
+ - Découverte de Wordpress
