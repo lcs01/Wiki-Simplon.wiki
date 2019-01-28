@@ -25,7 +25,9 @@ Semaine 3 :
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 4 : 
 
-- Java : série d'exercices
+- Java : série d'exercices 
+
+ - Découverte de Spring et Swing (vidéos) 
 
 - Installation d'Eclipse J2EE pour changer de Eclipse 
 
@@ -44,10 +46,13 @@ Semaine 5 :
 
 Semaine 6 : 
 
-- Début du projet couture : apprendre à lire et faire une maquette de sites webs
+ - Début du projet couture : apprendre à lire et faire une maquette de sites webs
 
 
-- Découverte du Grid et de flexbox avec CSS 
+ - Découverte du Grid et de flexbox avec CSS
+
+
+ - Correction des exercices Java 
 
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -89,3 +94,9 @@ Semaine 9 :
  - Installation de SublimeText 
 
  - Découverte de Wordpress
+
+ - Correction des exercices JAVA 
+ 
+
+
+ 
