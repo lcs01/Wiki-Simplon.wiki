@@ -105,6 +105,8 @@ Semaine 9 :
 
  - Premiers pas avec Swing 
 
+ - Optimisation et nettoyage d'Ubuntu 
+
 
  
 
