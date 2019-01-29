@@ -106,6 +106,8 @@ Semaine 9 :
  - Premiers pas avec Swing 
 
  - Optimisation et nettoyage d'Ubuntu 
+ 
+ - Premiers pas avec Python et Emacs25 
 
 
  
