@@ -1,3 +1,7 @@
+Ce Wiki contient les choses apprises pendant la formation ainsi que mon apprentissage personel. 
+
+
+
 Semaine 1 et 2 "La prairie" https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON  :+1: 
 
 - Installation d'Ubuntu 
@@ -96,6 +100,12 @@ Semaine 9 :
  - Découverte de Wordpress
 
  - Correction des exercices JAVA 
+
+ - Veille de Eric et Pablo sur Materialize 
+
+ - Premiers pas avec Swing 
+
+
  
 
 
