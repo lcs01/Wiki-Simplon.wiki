@@ -103,12 +103,17 @@ Semaine 9 :
 
  - Veille de Eric et Pablo sur Materialize 
 
- - Premiers pas avec Swing 
+ - Premiers pas avec Materialize 
+
+ - Premiers pas avec Swing (premier application) 
 
  - Optimisation et nettoyage d'Ubuntu 
  
  - Premiers pas avec Python et Emacs25 
 
+ -  Le language orientée objet en JAVA 
+
+ - Premier hébergement de site web (wiki)
 
  
 
