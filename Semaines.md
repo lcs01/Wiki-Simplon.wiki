@@ -4,11 +4,11 @@ Ce Wiki contient les choses apprises pendant la formation ainsi que mon apprenti
 
 Semaine 1 et 2 "La prairie" https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON  :+1: 
 
-- Installation d'Ubuntu 
+- [Installation d'Ubuntu](https://openclassrooms.com/fr/courses/43538-reprenez-le-controle-a-laide-de-linux/36939-tester-et-installer-ubuntu)
 
 - S'adapter à l'environnement Ubuntu, découvrir le terminal. 
 
-- Installation d'Eclipse 
+- [Installation d'Eclipse](https://openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/20304-installer-les-outils-de-developpement)
 
 - Premiers pas dans JAVA avec une série d'exercices : les variables, les fonctions, les conditions, algorythmique 
 
@@ -24,7 +24,7 @@ Semaine 3 :
 
 - Java : série d'exercices : les boucles, algorythmie
 
-- Découverte des méthodes agiles
+- [Découverte des méthodes agiles](https://github.com/lcs01/Methodes-travail-et-apprentissage/wiki/Les-m%C3%A9thodes-agiles)
 
 ----------------------------------------------------------------------------------------------------------------------
 Semaine 4 : 
@@ -65,9 +65,9 @@ Semaine 7 : https://github.com/lcs01/Semaine-7-
 
 - Java : série d'exercice 
 
-- Installation de visual studio code
+- [Installation de Visual Studio Code](https://www.lucidar.me/fr/dev-c-cpp/how-to-install-visual-studio-code-on-ubuntu/)
 
-- Installation de Netbeans
+- [Installation de Netbeans](https://doc.ubuntu-fr.org/netbeans)
 
 ----------------------------------------------------------------------------------------------------------------------
 
@@ -83,7 +83,7 @@ Semaine 8 :
 
 - Initialisation de vuejs 
 
-- Installation de nodeJS
+- [Installation de nodeJS](https://www.tutorialspoint.com/nodejs/nodejs_environment_setup.htm)
 
 - Premiers pas avec php
 
@@ -95,7 +95,7 @@ Semaine 9 :
 
  - POO
 
- - Installation de SublimeText 
+ - [Installation de SublimeText](https://doc.ubuntu-fr.org/sublime-text)
 
  - Découverte de Wordpress
 
