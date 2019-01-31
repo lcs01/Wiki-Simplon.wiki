@@ -12,7 +12,7 @@ Ce Wiki contient les choses apprises pendant la formation ainsi que mon apprenti
 
 - Premiers pas dans JAVA avec une série d'exercices : les variables, les fonctions, les conditions, algorythmique 
 
-- Installation de Brackets et premiers pas avec le Html CSS ,découverte de Bootstrap 
+- [Installation de Brackets](https://itsfoss.com/install-brackets-ubuntu/) et premiers pas avec le Html CSS ,découverte de Bootstrap 
 
 - Premiers pas avec git 
 
