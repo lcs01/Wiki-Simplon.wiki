@@ -10,7 +10,7 @@ Semaine 1 et 2 "La prairie" https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON  :+1
 
 - Installation d'Eclipse 
 
-- Premiers pas dans JAVA avec une série d'exercices 
+- Premiers pas dans JAVA avec une série d'exercices : les variables, les fonctions, les conditions, algorythmique 
 
 - Installation de Brackets et premiers pas avec le Html CSS ,découverte de Bootstrap 
 
@@ -22,7 +22,7 @@ Semaine 3 :
 
 - JavaScript : série d'exercices 
 
-- Java : série d'exercices
+- Java : série d'exercices : les boucles, algorythmie
 
 - Découverte des méthodes agiles
 
