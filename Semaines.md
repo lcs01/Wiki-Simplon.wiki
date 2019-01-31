@@ -103,7 +103,7 @@ Semaine 9 :
 
  - Veille de Eric et Pablo sur Materialize 
 
- - Premiers pas avec Materialize 
+ - Premiers pas avec Materialize : [Mon site](http://sister-splashes.000webhostapp.com/)
 
  - Premiers pas avec Swing (premier application) 
 
@@ -114,6 +114,8 @@ Semaine 9 :
  -  Le language orientée objet en JAVA 
 
  - Premier hébergement de site web /  Présentation et création d'un [tutoriel](https://github.com/lcs01/WikiWebSites/wiki/H%C3%A9berger-un-site-Web)
+
+  - JAVA: l'héritage et le polymorphisme, les classes abstraites et les interfaces, l'implémentation
 
 
  
