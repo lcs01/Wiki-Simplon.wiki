@@ -2,7 +2,7 @@ Ce Wiki contient les choses apprises pendant la formation ainsi que mon apprenti
 
 
 
-Semaine 1 et 2 "La prairie" https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON  :+1: 
+[Semaine 1 et 2 "La prairie"](https://github.com/lcs01/SEMAINE-1-ET-2-SIMPLON)  :+1: 
 
 - [Installation d'Ubuntu](https://openclassrooms.com/fr/courses/43538-reprenez-le-controle-a-laide-de-linux/36939-tester-et-installer-ubuntu)
 
@@ -61,7 +61,7 @@ Semaine 6 :
 
 ----------------------------------------------------------------------------------------------------------------------
 
-Semaine 7 : https://github.com/lcs01/Semaine-7-
+[Semaine 7](https://github.com/lcs01/Semaine-7-)
 
 - Java : série d'exercice 
 
