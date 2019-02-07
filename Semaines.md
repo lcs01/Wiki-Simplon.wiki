@@ -124,6 +124,12 @@ Semaine 10  Intéraction Html Css JS ([Mon repository](https://github.com/lcs01/
  - Site web : Films (Création d'une maquette) 
  
  - Le DOM 
+
+ - Json
+
+ - Les requetes Ajax 
+
+
  
 
 
