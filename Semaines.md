@@ -129,6 +129,13 @@ Semaine 10  Intéraction Html Css JS ([Mon repository](https://github.com/lcs01/
 
  - Les requetes Ajax 
 
+----------------------------------------------------------------------------------------------------------
+
+Semaine 11: JAVA 
+
+ - Création d'un tamagotchi avec Java et Swing 
+
+
 
  
 
