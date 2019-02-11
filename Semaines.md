@@ -69,6 +69,8 @@ Semaine 6 :
 
 - [Installation de Netbeans](https://doc.ubuntu-fr.org/netbeans)
 
+ - Les différents IDE
+
 ----------------------------------------------------------------------------------------------------------------------
 
 Semaine 8 :
