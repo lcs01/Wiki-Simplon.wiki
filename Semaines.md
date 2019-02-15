@@ -138,7 +138,8 @@ Semaine 11: JAVA
  - Création d'un tamagotchi avec Java et Swing 
 
  - Les interfaces, WindowBuilder(Design) 
-
+ 
+ - Nouvelle version de mon CV
 
 
  
