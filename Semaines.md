@@ -141,6 +141,8 @@ Semaine 11: JAVA
  
  - Nouvelle version de mon CV
 
+----------------------------------------------------------------------------------------------------------------------
+
 Semaine 12 : JAVA / Site Web
 
  - Création de la page d'acceuil du site Spotify
