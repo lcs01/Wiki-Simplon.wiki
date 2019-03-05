@@ -141,8 +141,23 @@ Semaine 11: JAVA
  
  - Nouvelle version de mon CV
 
+Semaine 12 : JAVA / Site Web
+
+ - Création de la page d'acceuil du site Spotify
+
+ - Tamagotchi (implémentation du son) 
 
  
+
+Semaine 13 : JAVA / BASE DE DONNEES
+
+ - Reprise et corrections des exercices JAVA
+ 
+ - Installation de Xampp(mySQL, php , Apache2, perl, phpMyAdmin etc... ) 
+
+ - [Création d'une base de donnée mySQL](https://github.com/lcs01/BDD)
+
+ - Premiers pas avec les requetes SQL 
 
 
  
