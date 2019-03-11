@@ -160,7 +160,10 @@ Semaine 13 : JAVA / BASE DE DONNEES
 
  - [Création d'une base de donnée mySQL](https://github.com/lcs01/BDD)
 
- - Premiers pas avec les requetes SQL 
+ - Premiers pas avec les requêtes SQL 
 
+----------------------------------------------------------------------------------------------------------------------
 
+Semaine 14 : CRUD
+ 
  
